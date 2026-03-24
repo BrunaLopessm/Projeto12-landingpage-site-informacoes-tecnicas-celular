@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html;charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informações do Celular</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="main">
+        <nav>
+            <div class="logo">
+                <img src="img/logo.png">
+            </div>
+
+            <div class="nav-links">
+                <ul>
+                    <li><a href="#">Início</a></li>
+                    <li><a href="#">Celular</a></li>
+                    <li><a href="#">Acessórios</a></li>
+                    <li><a href="#">Carrinho</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <div class="information">
+            <div class="overlay"></div>
+
+            <img src="img/mobile.png" class="mobile">
+
+            <div id="circle">
+
+                <div class="feature one">
+                    <img src="img/camera.png" alt="">
+                    <div>
+                        <h1>Câmera</h1>
+                        <p>12MP, Lente Grande Angular</p>
+                    </div>
+                </div>
+
+                <div class="feature two">
+                    <img src="img/processor.png" alt="">
+                    <div>
+                        <h1>Processador</h1>
+                        <p>Snapdragon Octa-core 11nm</p>
+                    </div>
+                </div>
+
+                <div class="feature three">
+                    <img src="img/display.png" alt="">
+                    <div>
+                        <h1>Tela</h1>
+                        <p>6.5" Mini-Drop Tela Inteira</p>
+                    </div>
+                </div>
+
+                <div class="feature four">
+                    <img src="img/battery.png" alt="">
+                    <div>
+                        <h1>Bateria</h1>
+                        <p>5000mAh, 720h em Espera</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="controls">
+            <img src="img/arrow.png" id="upBtn">
+            <h3>Recursos</h3>
+            <img src="img/arrow.png" id="downBtn">
+        </div>
+    </div>
+
+    <script>
+        var circle = document.getElementById("circle");
+        var upBtn = document.getElementById("upBtn");
+        var downBtn = document.getElementById("downBtn");
+
+        var rotateValue = circle.style.transform;
+        var rotateSum;
+
+        upBtn.onclick = function () {
+            rotateSum = rotateValue + "rotate(-90deg)";
+            circle.style.transform = rotateSum;
+            rotateValue = rotateSum;
+        }
+
+        downBtn.onclick = function () {
+            rotateSum = rotateValue + "rotate(90deg)";
+            circle.style.transform = rotateSum;
+            rotateValue = rotateSum;
+        }
+    </script>
+</body>
+
+</html>
